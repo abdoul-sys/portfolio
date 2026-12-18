@@ -80,40 +80,38 @@ const i18n = {
 
 const cmdResponses = {
   de: {
-    whoami: "Abdoul — angehender Fachinformatiker für Systemintegration (Umschulung @ Wifa GmbH, Aachen)\nmit 9+ Jahren Erfahrung in Grafikdesign, UI/UX und Videoproduktion.",
+    whoami: "Abdoul — angehender Fachinformatiker für Systemintegration (Umschulung @ Wifa GmbH, Aachen)\nmit 10+ Jahren Erfahrung in Grafikdesign, UI/UX und Videoproduktion.",
     cv: [
       "08/2026 – heute   Umschulung Fachinformatiker Systemintegration (IHK) | Wifa GmbH, Aachen",
-      "07/2026           Umschulungsvorbereitung | Wifa GmbH, Aachen",
-      "07/2021 – 02/2026 Medien- und Grafikdesigner | Carstyle, Niederzier",
-      "07/2020 – 02/2021 Selbständigkeit — Grafikdesigner & Videoproduzent",
-      "05/2018 – 02/2019 Produktionsmitarbeiter Druckindustrie | EKÜ GmbH, Düren",
-      "2014 – 2015       Videoeditor | Showbiz Agency SA, Conakry",
-      "2007 – 2021       Bachelor Mediengestaltung | Institut für Kunst, Dubreka",
-      "2003 – 2006       Abitur | Conakry"
+      "07/2021 – 02/2026       Medien- und Grafikdesigner | Carstyle, Niederzier",
+      "07/2020 – 02/2021       Selbständigkeit — Grafikdesigner & Videoproduzent",
+      "05/2018 – 02/2019       Produktionsmitarbeiter Druckindustrie | EKÜ GmbH, Düren",
+      "01/2010 – 09/2015       Videoeditor | Showbiz Agency SA, Conakry",
+      "10/2007 – 07/2011       Bachelor Mediengestaltung | Institut für Kunst, Dubreka",
+      "11/2003 – 07/2006       Abitur | Conakry"
     ].join("\n"),
     skills: "Systeme & LAN : LAN, Netzwerktechnik, Rechnerarchitektur, MS-365\nCode & Web    : Python, Java, HTML/CSS, JavaScript, WordPress\nKI & Tools    : Prompting, Gamma, Dokumentation\nDesign & Video: Photoshop, Illustrator, InDesign, Premiere Pro, Final Cut, CapCut",
-    personendaten: "Name      : Diallo\nVorname   : Abdoulaye Gassimou\nE-Mail    : " + EMAIL + "\nAdresse   : Eintrachtstraße 30a, 52353 Düren, NRW\nMobilität : Führerschein Klasse B, eigener PKW",
-    contact: "E-Mail   : " + EMAIL + "\nStandort : Düren, NRW (Aachen / Köln )\nTelefone: +49 163 88438876",
+    identity: "Name      : Diallo\nVorname   : Abdoulaye Gassimou\nMobilität : Führerschein Klasse B, eigener PKW",
+    contact: "E-Mail   : " + EMAIL + "\nAdresse : Eintrachtstraße 30a,52353 Düren, NRW \nTelefone: +49 163 88438876",
     coffee: "Sehr gerne! Ich bringe gute Laune mit — sag einfach Bescheid für ein Gespräch in Düren, Aachen oder Köln.",
-    help: "Verfügbare Befehle: whoami, cv, skills, personendaten, contact, coffee, clear"
+    help: "Verfügbare Befehle: whoami, cv, skills, identity, contact, coffee, clear"
   },
   fr: {
-    whoami: "Abdoul — futur Fachinformatiker für Systemintegration (reconversion @ Wifa GmbH, Aachen)\navec 9+ ans d'expérience en graphisme, UI/UX et montage vidéo.",
+    whoami: "Abdoul — futur Fachinformatiker für Systemintegration (reconversion @ Wifa GmbH, Aachen)\navec 10+ ans d'expérience en graphisme, UI/UX et montage vidéo.",
     cv: [
-      "08/2026 – présent Reconversion Fachinformatiker Systemintegration (IHK) | Wifa GmbH, Aachen",
-      "07/2026           Préparation à la reconversion | Wifa GmbH, Aachen",
-      "07/2021 – 02/2026 Designer média & graphiste | Carstyle, Niederzier",
-      "07/2020 – 02/2021 Indépendant — Graphiste & producteur vidéo",
-      "05/2018 – 02/2019 Opérateur de production imprimerie | EKÜ GmbH, Düren",
-      "2014 – 2015       Monteur vidéo | Showbiz Agency SA, Conakry",
-      "2007 – 2021       Bachelor Design média | Institut für Kunst, Dubreka",
-      "2003 – 2006       Baccalauréat (Abitur) | Conakry"
+      "08/2026 – présent       Reconversion Fachinformatiker Systemintegration (IHK) | Wifa GmbH, Aachen",
+      "07/2021 – 02/2026       Designer média & graphiste | Carstyle, Niederzier",
+      "07/2020 – 02/2021       Indépendant — Graphiste & producteur vidéo",
+      "05/2018 – 02/2019       Opérateur de production imprimerie | EKÜ GmbH, Düren",
+      "01/2010 – 09/2015       Monteur vidéo | Showbiz Agency SA, Conakry",
+      "10/2007 – 07/2011       Bachelor Design média | Institut für Kunst, Dubreka",
+      "11/2003 – 07/2006       Baccalauréat (Abitur) | Conakry"
     ].join("\n"),
     skills: "Systèmes & LAN : LAN, réseaux, architecture matérielle, MS-365\nCode & Web     : Python, Java, HTML/CSS, JavaScript, WordPress\nIA & Outils    : Prompting, Gamma, documentation\nDesign & Vidéo : Photoshop, Illustrator, InDesign, Premiere Pro, Final Cut, CapCut",
-    personendaten: "Nom       : Diallo\nPrénom    : Abdoulaye Gassimou\nE-Mail    : " + EMAIL + "\nAdresse   : Eintrachtstraße 30as, 52353 Düren, NRW\nMobilité  : Permis B, véhicule personnel",
-    contact: "E-Mail       : " + EMAIL + "\nLocalisation : Düren, NRW (Aachen / Köln)\nTelephone : +49 163 88438876",
+    identity: "Nom       : Diallo\nPrénom    : Abdoulaye Gassimou\nMobilité  : Permis B, véhicule personnel",
+    contact: "E-Mail       : " + EMAIL + "\nLocalisation : Eintrachtstraße 30a, 52353 Düren, NRW\nTelephone : +49 163 88438876",
     coffee: "Avec plaisir ! Dis-moi simplement quand tu es disponible pour échanger à Düren, Aachen ou Cologne.",
-    help: "Commandes disponibles : whoami, cv, skills, personendaten, contact, coffee, clear"
+    help: "Commandes disponibles : whoami, cv, skills, identity, contact, coffee, clear"
   }
 };
 
