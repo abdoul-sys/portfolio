@@ -1,4 +1,4 @@
-const EMAIL = "kontakt@abdoul-sys.example";
+const EMAIL = "abdoulgassimou@gmail.com";
 
 /* ===== TRANSLATIONS ===== */
 const i18n = {
@@ -92,8 +92,8 @@ const cmdResponses = {
       "2003 – 2006       Abitur | Conakry"
     ].join("\n"),
     skills: "Systeme & LAN : LAN, Netzwerktechnik, Rechnerarchitektur, MS-365\nCode & Web    : Python, Java, HTML/CSS, JavaScript, WordPress\nKI & Tools    : Prompting, Gamma, Dokumentation\nDesign & Video: Photoshop, Illustrator, InDesign, Premiere Pro, Final Cut, CapCut",
-    personendaten: "Name      : Abdoul\nVorname   : Abdoul\nE-Mail    : " + EMAIL + "\nAdresse   : Musterstraße 1, 52353 Düren, NRW\nMobilität : Führerschein Klasse B, eigener PKW",
-    contact: "E-Mail   : " + EMAIL + "\nStandort : Düren, NRW (Aachen / Köln / Remote)\nLinkedIn : https://linkedin.com/",
+    personendaten: "Name      : Diallo\nVorname   : Abdoulaye Gassimou\nE-Mail    : " + EMAIL + "\nAdresse   : Eintrachtstraße 30a, 52353 Düren, NRW\nMobilität : Führerschein Klasse B, eigener PKW",
+    contact: "E-Mail   : " + EMAIL + "\nStandort : Düren, NRW (Aachen / Köln )\nTelefone: +49 163 88438876",
     coffee: "Sehr gerne! Ich bringe gute Laune mit — sag einfach Bescheid für ein Gespräch in Düren, Aachen oder Köln.",
     help: "Verfügbare Befehle: whoami, cv, skills, personendaten, contact, coffee, clear"
   },
@@ -110,8 +110,8 @@ const cmdResponses = {
       "2003 – 2006       Baccalauréat (Abitur) | Conakry"
     ].join("\n"),
     skills: "Systèmes & LAN : LAN, réseaux, architecture matérielle, MS-365\nCode & Web     : Python, Java, HTML/CSS, JavaScript, WordPress\nIA & Outils    : Prompting, Gamma, documentation\nDesign & Vidéo : Photoshop, Illustrator, InDesign, Premiere Pro, Final Cut, CapCut",
-    personendaten: "Nom       : Abdoul\nPrénom    : Abdoul\nE-Mail    : " + EMAIL + "\nAdresse   : Musterstraße 1, 52353 Düren, NRW\nMobilité  : Permis B, véhicule personnel",
-    contact: "E-Mail       : " + EMAIL + "\nLocalisation : Düren, NRW (Aachen / Köln / Remote)\nLinkedIn     : https://linkedin.com/",
+    personendaten: "Nom       : Diallo\nPrénom    : Abdoulaye Gassimou\nE-Mail    : " + EMAIL + "\nAdresse   : Eintrachtstraße 30as, 52353 Düren, NRW\nMobilité  : Permis B, véhicule personnel",
+    contact: "E-Mail       : " + EMAIL + "\nLocalisation : Düren, NRW (Aachen / Köln)\nTelephone : +49 163 88438876",
     coffee: "Avec plaisir ! Dis-moi simplement quand tu es disponible pour échanger à Düren, Aachen ou Cologne.",
     help: "Commandes disponibles : whoami, cv, skills, personendaten, contact, coffee, clear"
   }
