@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="de" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>abdoul-sys — FISI // CREATIVE</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="header">
+    <div class="container header-inner">
+      <a href="#" class="brand">
+        abdoul-sys
+        <span class="brand-tag">FISI // CREATIVE</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Main Navigation">
+        <a href="#kompetenzen" data-i18n="nav_skills">Kompetenzen</a>
+        <a href="#profil" data-i18n="nav_profile">Profil &amp; Lernlog</a>
+        <a href="#kontakt" data-i18n="nav_contact">Kontakt</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="btn-control btn-terminal-nav" id="open-terminal-nav" type="button">&gt;_ Terminal</button>
+        <button class="btn-control" id="lang-btn" type="button" aria-label="Switch language">FR</button>
+        <button class="btn-control" id="theme-btn" type="button" aria-label="Toggle theme">☀️</button>
+        <button class="hamburger" id="hamburger-btn" type="button" aria-label="Menu">☰</button>
+      </div>
+    </div>
+
+    <div class="mobile-menu" id="mobile-menu">
+      <a href="#kompetenzen" data-i18n="nav_skills">Kompetenzen</a>
+      <a href="#profil" data-i18n="nav_profile">Profil &amp; Lernlog</a>
+      <a href="#kontakt" data-i18n="nav_contact">Kontakt</a>
+      <button type="button" id="open-terminal-mobile">&gt;_ Recruiter-Terminal</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container">
+        <div class="status-wrap">
+          <span class="status-badge">
+            <span class="status-dot"></span>
+            <span data-i18n="status">Umschulung FISI (Wifa GmbH, Aachen) • Düren / NRW</span>
+          </span>
+        </div>
+
+        <div class="hero-grid">
+          <!-- Colonne gauche -->
+          <div class="hero-col-left">
+            <div class="hero-meta">
+              <h3 data-i18n="h_s1">Systeme &amp; LAN</h3>
+              <p>LAN, Netzwerktechnik, Rechnerarchitektur, MS-365</p>
+            </div>
+            <div class="hero-meta">
+              <h3 data-i18n="h_s2">Code &amp; Web</h3>
+              <p>Python, Java, HTML/CSS, JavaScript, WordPress</p>
+            </div>
+            <div class="hero-meta">
+              <h3 data-i18n="h_s3">Design &amp; Medien</h3>
+              <p>Photoshop, Illustrator, InDesign, Premiere Pro</p>
+            </div>
+          </div>
+
+          <!-- Colonne centrale -->
+          <div class="hero-center">
+            <div class="portrait-frame">
+              <div class="portrait-fallback" id="portrait-fallback">A</div>
+              <img
+                src="profil.jpg"
+                alt="Abdoul — FISI // CREATIVE"
+                onerror="this.style.display='none'"
+                onload="document.getElementById('portrait-fallback').style.display='none'"
+              />
+            </div>
+            <h1 class="hero-name">ABDOUL</h1>
+            <div class="social-row">
+              <a href="https://linkedin.com/" target="_blank" rel="noopener" class="social-btn" title="LinkedIn">in</a>
+              <a href="https://github.com/" target="_blank" rel="noopener" class="social-btn" title="GitHub">GH</a>
+              <a href="mailto:kontakt@abdoul-sys.example" class="social-btn" title="E-Mail">@</a>
+              <a href="https://youtube.com/" target="_blank" rel="noopener" class="social-btn" title="YouTube">▶</a>
+            </div>
+          </div>
+
+          <!-- Colonne droite -->
+          <div class="hero-col-right">
+            <div class="hero-meta">
+              <h3 data-i18n="h_r1">Standort</h3>
+              <p>Düren, NRW<br />Aachen • Köln • Remote</p>
+            </div>
+            <div class="hero-meta">
+              <h3 data-i18n="h_r2">Sprachen</h3>
+              <p>Deutsch, English, Français</p>
+            </div>
+            <div class="hero-meta">
+              <h3 data-i18n="h_r3">Mobilität</h3>
+              <p data-i18n="h_r3_desc">Führerschein Klasse B<br />eigener PKW vorhanden</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- KOMPETENZEN (FLIP CARDS) -->
+    <section id="kompetenzen" class="section">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-eyebrow">Stack &amp; Tools</p>
+          <h2 class="section-title" data-i18n="skills_title">Kompetenzen</h2>
+        </div>
+
+        <div class="skills-grid">
+          <div class="flip-card" onclick="this.classList.toggle('flipped')">
+            <div class="flip-inner">
+              <div class="flip-face flip-front">
+                <span class="flip-num">01</span>
+                <div>
+                  <h3 data-i18n="c1_t">Systeme &amp; LAN</h3>
+                  <p>LAN, Netzwerktechnik, Hardware</p>
+                </div>
+                <span class="flip-hint" data-i18n="flip_hint">Details →</span>
+              </div>
+              <div class="flip-face flip-back">
+                <span class="flip-num">01 // FISI</span>
+                <p data-i18n="c1_back">Rechnerarchitektur, IP-Grundlagen, lokale Netzwerke und MS-365-Administration.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="flip-card" onclick="this.classList.toggle('flipped')">
+            <div class="flip-inner">
+              <div class="flip-face flip-front">
+                <span class="flip-num">02</span>
+                <div>
+                  <h3 data-i18n="c2_t">Code &amp; Web</h3>
+                  <p>Python, Java, HTML/CSS, JS</p>
+                </div>
+                <span class="flip-hint" data-i18n="flip_hint">Details →</span>
+              </div>
+              <div class="flip-face flip-back">
+                <span class="flip-num">02 // DEV</span>
+                <p data-i18n="c2_back">Skripting und objektorientierte Grundlagen sowie responsive Webseiten mit WordPress.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="flip-card" onclick="this.classList.toggle('flipped')">
+            <div class="flip-inner">
+              <div class="flip-face flip-front">
+                <span class="flip-num">03</span>
+                <div>
+                  <h3 data-i18n="c3_t">KI &amp; Workflows</h3>
+                  <p>Prompting, Gamma, Doku</p>
+                </div>
+                <span class="flip-hint" data-i18n="flip_hint">Details →</span>
+              </div>
+              <div class="flip-face flip-back">
+                <span class="flip-num">03 // TOOLS</span>
+                <p data-i18n="c3_back">Effiziente Dokumentation, Präsentationen und strukturierte Nutzung moderner KI-Tools.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="flip-card" onclick="this.classList.toggle('flipped')">
+            <div class="flip-inner">
+              <div class="flip-face flip-front">
+                <span class="flip-num">04</span>
+                <div>
+                  <h3 data-i18n="c4_t">Design &amp; Medien</h3>
+                  <p>Adobe CC, Final Cut, CapCut</p>
+                </div>
+                <span class="flip-hint" data-i18n="flip_hint">Details →</span>
+              </div>
+              <div class="flip-face flip-back">
+                <span class="flip-num">04 // CREATIVE</span>
+                <p data-i18n="c4_back">9+ Jahre Erfahrung in Grafikdesign, Branding, UI/UX, Print und Videoproduktion.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROFIL & LERNLOG -->
+    <section id="profil" class="section">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-eyebrow" data-i18n="profile_eye">Überblick &amp; Praxis</p>
+          <h2 class="section-title" data-i18n="profile_title">Profil &amp; Lernlog</h2>
+        </div>
+
+        <div class="split-grid">
+          <!-- Colonne gauche : Résumé express -->
+          <div class="card">
+            <div class="summary-list">
+              <div class="summary-item">
+                <div class="summary-date">08/2026 – 2028</div>
+                <h3 data-i18n="sum1_t">Umschulung FISI (IHK)</h3>
+                <p>Wifa GmbH, Aachen</p>
+              </div>
+              <div class="summary-item">
+                <div class="summary-date">07/2021 – 02/2026</div>
+                <h3 data-i18n="sum2_t">Medien- &amp; Grafikdesigner</h3>
+                <p>Carstyle, Niederzier — Print, Digital &amp; Web</p>
+              </div>
+              <div class="summary-item">
+                <div class="summary-date">2007 – 2021</div>
+                <h3 data-i18n="sum3_t">Bachelor Mediengestaltung</h3>
+                <p>Institut für Kunst, Dubreka</p>
+              </div>
+            </div>
+
+            <button class="btn-primary" id="open-cv-terminal" type="button" data-i18n="btn_open_cv">
+              &gt;_ Vollständigen CV im Terminal öffnen
+            </button>
+          </div>
+
+          <!-- Colonne droite : Lernlog & Code-Snippets -->
+          <div class="card">
+            <div class="snippets-list">
+              <div class="snippet">
+                <div class="snippet-top">
+                  <span class="snippet-tag">PYTHON</span>
+                  <span class="snippet-date">Log #01</span>
+                </div>
+                <h4 data-i18n="sn1_t">Einfacher Host-Check im lokalen Netz</h4>
+                <code>import os
+os.system("ping -c 1 192.168.1.1")</code>
+              </div>
+
+              <div class="snippet">
+                <div class="snippet-top">
+                  <span class="snippet-tag">LAN / CLI</span>
+                  <span class="snippet-date">Log #02</span>
+                </div>
+                <h4 data-i18n="sn2_t">IP-Konfiguration schnell prüfen</h4>
+                <code>ipconfig /all   # Windows
+ip a            # Linux</code>
+              </div>
+
+              <div class="snippet">
+                <div class="snippet-top">
+                  <span class="snippet-tag">JAVA</span>
+                  <span class="snippet-date">Log #03</span>
+                </div>
+                <h4 data-i18n="sn3_t">Klassen &amp; Einstiegspunkt</h4>
+                <code>public class Main {
+  public static void main(String[] args) {
+    System.out.println("Hallo FISI!");
+  }
+}</code>
+              </div>
+            </div>
+
+            <a href="https://linkedin.com/" target="_blank" rel="noopener" class="btn-outline" data-i18n="btn_linkedin">
+              Mehr Lern-Updates auf LinkedIn →
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- RECRUITER-TERMINAL (MASQUÉ PAR DÉFAUT, JUSTE AVANT KONTAKT) -->
+    <section id="terminal-section" class="terminal-section" aria-label="Recruiter Terminal">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-eyebrow">Interactive Console</p>
+          <h2 class="section-title">Recruiter-Terminal</h2>
+        </div>
+
+        <div class="terminal-window">
+          <div class="terminal-bar">
+            <div class="term-dots">
+              <span class="term-dot dot-close" id="term-dot-close" title="Close"></span>
+              <span class="term-dot dot-min"></span>
+              <span class="term-dot dot-max"></span>
+            </div>
+            <span class="term-title">abdoul@abdoul-sys: ~</span>
+            <button type="button" class="term-close-btn" id="term-close-btn" aria-label="Terminal schließen">×</button>
+          </div>
+
+          <div class="term-pills">
+            <button class="term-pill" type="button" data-cmd="whoami">whoami</button>
+            <button class="term-pill" type="button" data-cmd="cv">cv</button>
+            <button class="term-pill" type="button" data-cmd="skills">skills</button>
+            <button class="term-pill" type="button" data-cmd="personendaten">personendaten</button>
+            <button class="term-pill" type="button" data-cmd="contact">contact</button>
+            <button class="term-pill" type="button" data-cmd="coffee">coffee</button>
+            <button class="term-pill" type="button" data-cmd="help">help</button>
+            <button class="term-pill" type="button" data-cmd="clear">clear</button>
+          </div>
+
+          <div class="term-body" id="term-body"></div>
+
+          <form class="term-input-row" id="term-form" autocomplete="off">
+            <span class="term-prompt">abdoul-sys:~$</span>
+            <input type="text" class="term-input" id="term-input" placeholder="help" aria-label="Terminal command input" />
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- KONTAKT -->
+    <section id="kontakt" class="section">
+      <div class="container">
+        <div class="contact-card">
+          <p class="section-eyebrow" data-i18n="contact_sub">Verfügbar für ein FISI-Praktikum</p>
+          <h2 class="section-title" data-i18n="contact_title">Kontakt aufnehmen</h2>
+          <p class="lead" data-i18n="contact_lead">
+            Ich suche ein Praktikum im Bereich Fachinformatik für Systemintegration in der Region Düren, Aachen oder Köln.
+          </p>
+          <div class="contact-actions">
+            <button type="button" class="btn-primary" id="copy-email-btn">
+              kontakt@abdoul-sys.example
+            </button>
+            <button type="button" class="btn-outline" id="open-terminal-contact">
+              &gt;_ Terminal
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      © 2026 abdoul-sys • Düren, NRW • FISI // CREATIVE
+    </div>
+  </footer>
+
+  <div class="toast" id="toast">E-Mail kopiert</div>
+
+  <script src="script.js"></script>
+</body>
+</html>
